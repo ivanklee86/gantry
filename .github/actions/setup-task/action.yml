@@ -9,7 +9,7 @@ inputs:
     # A valid semver short-circuits that lookup, so no API request is made.
     description: 'Exact Task version to install, without the leading `v`.'
     required: false
-    default: '3.54.0' # github-releases/go-task/task
+    default: '3.55.0' # github-releases/go-task/task
   repo-token:
     description: 'Token used to authenticate the go-task/task tag lookup (only used if `version` is ever a range).'
     required: false
